@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  padding-top: 4rem;
+}
+
+.container {
+  background: #1f2933;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  width: 480px;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
